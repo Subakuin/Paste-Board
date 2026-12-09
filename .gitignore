@@ -1,0 +1,5 @@
+.DS_Store
+*.app/
+*.zip
+/dist/
+/Paste Board 使用说明.html
